@@ -28039,5 +28039,31 @@
     "IGDBId": null,
     "Selected": false,
     "FriendlyName": "WEREWOLF: THE APOCALYPSE"
+  },
+  {
+    "GameID": 2158,
+    "Name": "Overclocked: A History of Violence",
+    "LogoURL": "games/covers/2158.jpg",
+    "Store": "GOG",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "OVERCLOCKED: A HISTORY OF VIOLENCE"
+  },
+  {
+    "GameID": 2159,
+    "Name": "Dead Age 2",
+    "LogoURL": "games/covers/2159.jpg",
+    "Store": "GOG",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "DEAD AGE 2"
   }
 ]
