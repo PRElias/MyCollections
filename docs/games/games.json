@@ -28065,5 +28065,57 @@
     "IGDBId": null,
     "Selected": false,
     "FriendlyName": "DEAD AGE 2"
+  },
+  {
+    "GameID": 2160,
+    "Name": "The Spell Brigade",
+    "LogoURL": "games/covers/2160.png",
+    "Store": "Steam",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": 2904000,
+    "SteamOriginalImageURL": ".jpg",
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "THE SPELL BRIGADE"
+  },
+  {
+    "GameID": 2161,
+    "Name": "Strange Antiquities",
+    "LogoURL": "games/covers/2161.jpg",
+    "Store": "Epic",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "STRANGE ANTIQUITIES"
+  },
+  {
+    "GameID": 2162,
+    "Name": "Warhammer 40,000: Space Marine Master Crafted Edition",
+    "LogoURL": "games/covers/2162.jpg",
+    "Store": "Epic",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "WARHAMMER 40,000: SPACE MARINE MASTER CRAFTED EDITION"
+  },
+  {
+    "GameID": 2163,
+    "Name": "Bloodshed: Bloodshed",
+    "LogoURL": "games/covers/2163.jpg",
+    "Store": "Epic",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "BLOODSHED: BLOODSHED"
   }
 ]
