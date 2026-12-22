@@ -28221,5 +28221,31 @@
     "IGDBId": null,
     "Selected": false,
     "FriendlyName": "SPYRO™ REIGNITED TRILOGY"
+  },
+  {
+    "GameID": 2172,
+    "Name": "Graveyard Keeper",
+    "LogoURL": "games/covers/2172.jpg",
+    "Store": "Epic",
+    "System": "PC",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "GRAVEYARD KEEPER"
+  },
+  {
+    "GameID": 2173,
+    "Name": "XIII",
+    "LogoURL": "games/covers/2173.jpg",
+    "Store": "Windows Store",
+    "System": "XBOXSeries",
+    "Disabled": false,
+    "SteamApID": null,
+    "SteamOriginalImageURL": null,
+    "IGDBId": null,
+    "Selected": false,
+    "FriendlyName": "XIII"
   }
 ]
